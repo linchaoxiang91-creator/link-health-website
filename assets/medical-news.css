@@ -1,0 +1,104 @@
+.news-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 4vw, 45px);
+  padding: clamp(16px, 3vw, 30px);
+}
+
+.news-feature figure,
+.news-story figure {
+  margin: 0;
+}
+
+.news-feature img,
+.news-story img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.news-feature figcaption,
+.news-story figcaption,
+.news-story-meta {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.news-feature h2 {
+  margin: 14px 0;
+}
+
+.news-feature-copy p + p {
+  margin-top: 18px;
+  color: #237d75;
+  font-weight: 600;
+}
+
+.news-story {
+  max-width: 870px;
+  margin: auto;
+  padding: clamp(30px, 6vw, 72px) 22px 72px;
+}
+
+.news-story h1 {
+  color: var(--navy);
+  font: 500 clamp(30px, 5vw, 46px)/1.4 "Songti SC", "Noto Serif CJK SC", serif;
+  margin: 14px 0;
+}
+
+.news-story h2 {
+  font-size: clamp(23px, 3vw, 30px);
+  margin: 32px 0 12px;
+}
+
+.news-story .news-body {
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.news-story .news-body a {
+  color: #237d75;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.news-story figure,
+.news-gallery {
+  margin: 26px 0;
+}
+
+.news-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.news-gallery figure {
+  margin: 0;
+}
+
+.news-gallery img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.news-observation {
+  background: #edf7f4;
+  border-left: 3px solid #238b82;
+  margin: 28px 0;
+  padding: 18px 22px;
+}
+
+.news-observation h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 670px) {
+  .news-feature,
+  .news-gallery {
+    grid-template-columns: 1fr;
+  }
+}
